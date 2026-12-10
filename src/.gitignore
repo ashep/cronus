@@ -1,7 +1,5 @@
 /cmake-build-default
-/build
-/build_max7219
-/build_ws2812
+/build*
 /managed_components
 sdkconfig
 sdkconfig.old
